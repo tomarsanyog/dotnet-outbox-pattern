@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Docs/">
+    <File Path="IMPLEMENTATION-SUMMARY.md" />
+    <File Path="OUTBOX-PATTERN.md" />
+    <File Path="QUICK-START.md" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="OutboxPattern.Application/OutboxPattern.Application.csproj" />
+  <Project Path="OutboxPattern.Data/OutboxPattern.Data.csproj" />
+  <Project Path="OutboxPattern.Domain/OutboxPattern.Domain.csproj" />
+  <Project Path="OutboxPattern.Tests/OutboxPattern.Tests.csproj" />
+</Solution>
